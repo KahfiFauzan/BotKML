@@ -12,10 +12,13 @@
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.1",
     "@mapbox/polyline": "^1.2.1",
-    "axios": "^1.10.0",
+    "axios": "^1.11.0",
     "canvas": "^3.1.2",
-    "dotenv": "^17.0.1",
+    "dotenv": "^17.2.1",
+    "json2csv": "^6.0.0-alpha.2",
     "node-telegram-bot-api": "^0.66.0",
+    "nodemailer": "^7.0.5",
+    "sqlite3": "^5.1.7",
     "staticmaps": "^1.13.1",
     "winston": "^3.17.0"
   }

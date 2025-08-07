@@ -1,0 +1,193 @@
+[ACTIVITY] 6/8/2025, 09.44.38 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: PROYEK ABCD
+[ACTIVITY] 6/8/2025, 09.44.56 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.278377, 106.662429
+[ACTIVITY] 6/8/2025, 09.44.57 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main_add_asset
+[ERROR] 6/8/2025, 09.44.58 - Callback Query Error | Error: Error: ETELEGRAM: 400 Bad Request: chat_id is empty
+    at D:\Project KP\BotKML\node_modules\node-telegram-bot-api\src\telegram.js:316:15
+    at tryCatcher (D:\Project KP\BotKML\node_modules\bluebird\js\release\util.js:16:23)
+    at Promise._settlePromiseFromHandler (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:547:31)
+    at Promise._settlePromise (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:604:18)
+    at Promise._settlePromise0 (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:649:10)
+    at Promise._settlePromises (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:729:18)
+    at _drainQueueStep (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:93:12)
+    at _drainQueue (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:86:9)
+    at Async._drainQueues (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:102:5)
+    at Async.drainQueues (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:15:14)
+    at process.processImmediate (node:internal/timers:491:21)
+[ACTIVITY] 6/8/2025, 09.47.07 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: oke
+[ACTIVITY] 6/8/2025, 09.47.34 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.278447, 106.662354
+[ACTIVITY] 6/8/2025, 09.47.36 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main_add_asset
+[ACTIVITY] 6/8/2025, 09.48.05 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat_ODP
+[ACTIVITY] 6/8/2025, 09.48.06 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: item_back_cat
+[ERROR] 6/8/2025, 09.48.06 - Callback Query Error | Error: TypeError: Cannot read properties of undefined (reading 'requiresStatus')
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:229:24)
+    at TelegramBot.emit (D:\Project KP\BotKML\node_modules\eventemitter3\index.js:181:35)
+    at TelegramBot.processUpdate (D:\Project KP\BotKML\node_modules\node-telegram-bot-api\src\telegram.js:792:12)
+    at D:\Project KP\BotKML\node_modules\node-telegram-bot-api\src\telegramPolling.js:110:22
+    at Array.forEach (<anonymous>)
+    at D:\Project KP\BotKML\node_modules\node-telegram-bot-api\src\telegramPolling.js:106:17
+    at tryCatcher (D:\Project KP\BotKML\node_modules\bluebird\js\release\util.js:16:23)
+    at Promise._settlePromiseFromHandler (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:547:31)
+    at Promise._settlePromise (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:604:18)
+    at Promise._settlePromise0 (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:649:10)
+    at Promise._settlePromises (D:\Project KP\BotKML\node_modules\bluebird\js\release\promise.js:729:18)
+    at _drainQueueStep (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:93:12)
+    at _drainQueue (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:86:9)
+    at Async._drainQueues (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:102:5)
+    at Async.drainQueues [as _onImmediate] (D:\Project KP\BotKML\node_modules\bluebird\js\release\async.js:15:14)
+    at process.processImmediate (node:internal/timers:491:21)
+[ACTIVITY] 6/8/2025, 09.53.28 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: Proyekabcd
+[ACTIVITY] 6/8/2025, 09.54.02 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: -6.269529197909213, 106.65446948853095
+[ACTIVITY] 6/8/2025, 09.54.02 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.269529197909213, 106.65446948853095
+[ACTIVITY] 6/8/2025, 09.54.04 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 09.54.26 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::AKSESORIS
+[ACTIVITY] 6/8/2025, 10.02.47 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: OKE123
+[ACTIVITY] 6/8/2025, 10.02.56 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: -6.269651841583049, 106.65445339527847
+[ACTIVITY] 6/8/2025, 10.02.56 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.269651841583049, 106.65445339527847
+[ACTIVITY] 6/8/2025, 10.02.57 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 10.03.01 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::ODC
+[ACTIVITY] 6/8/2025, 10.03.05 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: odc-123
+[ACTIVITY] 6/8/2025, 10.03.12 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::next_loc
+[ACTIVITY] 6/8/2025, 10.04.55 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.303512, 106.684775
+[ACTIVITY] 6/8/2025, 10.05.01 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 10.05.07 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::main
+[ACTIVITY] 6/8/2025, 10.05.08 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::set_line
+[ACTIVITY] 6/8/2025, 10.05.10 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: linecat::KABEL
+[ACTIVITY] 6/8/2025, 10.05.12 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: lineitem::KABEL::Kabel Udara 12 Core
+[ERROR] 6/8/2025, 10.05.12 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: line_item
+[ACTIVITY] 6/8/2025, 10.42.28 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: tes
+[ACTIVITY] 6/8/2025, 10.42.36 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.267348, 106.639889
+[ACTIVITY] 6/8/2025, 10.42.39 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 10.42.44 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::TIANG
+[ACTIVITY] 6/8/2025, 10.42.54 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: item::TIANG::Tiang Besi 9 meter
+[ACTIVITY] 6/8/2025, 10.43.11 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: status::TIANG::Tiang Besi 9 meter::Baru
+[ACTIVITY] 6/8/2025, 10.43.19 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: tes
+[ACTIVITY] 6/8/2025, 10.43.21 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 10.43.23 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::AKSESORIS
+[ACTIVITY] 6/8/2025, 10.43.32 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::cat
+[ACTIVITY] 6/8/2025, 10.43.34 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::ODP
+[ACTIVITY] 6/8/2025, 10.43.38 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::cat
+[ACTIVITY] 6/8/2025, 10.43.39 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::HANDHOLE
+[ACTIVITY] 6/8/2025, 10.43.50 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::cat
+[ACTIVITY] 6/8/2025, 10.43.52 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::ODC
+[ACTIVITY] 6/8/2025, 10.43.55 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: 0—
+[ACTIVITY] 6/8/2025, 10.43.57 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 10.44.21 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::ODC
+[ACTIVITY] 6/8/2025, 10.44.23 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: 00
+[ACTIVITY] 6/8/2025, 10.44.26 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::next_loc
+[ACTIVITY] 6/8/2025, 10.44.32 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.284406, 106.636935
+[ACTIVITY] 6/8/2025, 10.44.35 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::set_line
+[ACTIVITY] 6/8/2025, 10.44.40 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::main
+[ACTIVITY] 6/8/2025, 10.44.43 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::set_line
+[ACTIVITY] 6/8/2025, 10.44.45 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::main
+[ACTIVITY] 6/8/2025, 10.45.28 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::set_line
+[ACTIVITY] 6/8/2025, 10.45.31 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: linecat::KABEL
+[ACTIVITY] 6/8/2025, 10.45.32 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::linecat
+[ACTIVITY] 6/8/2025, 10.45.33 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: linecat::KABEL
+[ACTIVITY] 6/8/2025, 10.45.44 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::linecat
+[ACTIVITY] 6/8/2025, 10.45.46 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: linecat::GALIAN
+[ACTIVITY] 6/8/2025, 11.20.24 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: oke
+[ACTIVITY] 6/8/2025, 11.20.26 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: tes
+[ACTIVITY] 6/8/2025, 11.20.34 - User:  (@N/A) - ID: 1348403944 - Action: Location Received: -6.299555, 106.664843
+[ACTIVITY] 6/8/2025, 11.20.36 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: main::add_asset
+[ACTIVITY] 6/8/2025, 11.46.03 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: tes in state awaiting_project_name
+[ACTIVITY] 6/8/2025, 11.46.08 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 11.46.09 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 8, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:74:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:66:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:150:46)
+[ACTIVITY] 6/8/2025, 11.46.31 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 11.46.32 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 8, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:74:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:66:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:150:46)
+[ACTIVITY] 6/8/2025, 12.16.09 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: tes in state awaiting_project_name
+[ACTIVITY] 6/8/2025, 12.16.11 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 12.16.12 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 9, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:74:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:66:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:156:46)
+[ACTIVITY] 6/8/2025, 12.16.14 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 12.16.15 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 9, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:74:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:66:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:156:46)
+[ACTIVITY] 6/8/2025, 12.16.17 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 12.16.17 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 9, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:74:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:66:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:156:46)
+[ACTIVITY] 6/8/2025, 16.38.05 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: oke in state awaiting_project_name
+[ACTIVITY] 6/8/2025, 16.38.08 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.38.08 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 10, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:168:46)
+[ACTIVITY] 6/8/2025, 16.38.23 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.38.23 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 10, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:168:46)
+[ACTIVITY] 6/8/2025, 16.44.52 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: oke in state awaiting_project_name
+[ACTIVITY] 6/8/2025, 16.44.54 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.44.55 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 11, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:166:46)
+[ACTIVITY] 6/8/2025, 16.45.00 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.45.01 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 11, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:166:46)
+[ACTIVITY] 6/8/2025, 16.45.04 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.45.05 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 11, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:166:46)
+[ACTIVITY] 6/8/2025, 16.45.13 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.45.13 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 11, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:166:46)
+[ACTIVITY] 6/8/2025, 16.45.14 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ERROR] 6/8/2025, 16.45.14 - Callback Query Error | Error: Error: SQLITE_ERROR: no such column: point_type
+--> in Database#all('SELECT * FROM points WHERE project_id = ? AND point_type = ? ORDER BY point_id', [ 11, 'ASSET' ], [Function (anonymous)])
+    at D:\Project KP\BotKML\database.js:73:8
+    at new Promise (<anonymous>)
+    at Object.getProjectPoints (D:\Project KP\BotKML\database.js:65:52)
+    at TelegramBot.<anonymous> (D:\Project KP\BotKML\index.js:166:46)
+[ACTIVITY] 6/8/2025, 16.48.51 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: oke123 in state awaiting_project_name
+[ACTIVITY] 6/8/2025, 16.48.55 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ACTIVITY] 6/8/2025, 16.49.00 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: back::main
+[ACTIVITY] 6/8/2025, 16.49.02 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ACTIVITY] 6/8/2025, 16.49.04 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: point::new
+[ACTIVITY] 6/8/2025, 16.49.16 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: -6.270016106371353, 106.65476029678453 in state awaiting_location::asset
+[ACTIVITY] 7/8/2025, 08.46.20 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: trs in state awaiting_project_name
+[ACTIVITY] 7/8/2025, 08.46.22 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: nav::asset_placement
+[ACTIVITY] 7/8/2025, 08.46.25 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: point::new
+[ACTIVITY] 7/8/2025, 08.47.13 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: point::new
+[ACTIVITY] 7/8/2025, 08.47.29 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: point::edit
+[ACTIVITY] 7/8/2025, 08.47.40 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Callback: cat::ODC
+[ACTIVITY] 7/8/2025, 08.47.46 - User: Kahfi (@kahfifauzan) - ID: 1348403944 - Action: Text: odc-123 in state awaiting_asset_name
+[ERROR] 7/8/2025, 08.47.46 - Message Handler | Error: Error: SQLITE_CONSTRAINT: NOT NULL constraint failed: project_items.unit_price
