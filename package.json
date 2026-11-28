@@ -1,14 +1,15 @@
 {
-  "name": "project-kp",
+  "name": "infranexia-kml-incident-assistant",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run check",
+    "check": "node --check index.js && node --check generateReports.js && node --check database.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Internship prototype for Telegram-assisted telecom asset mapping, estimated cable distance and KML/CSV reports.",
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.1",
     "@mapbox/polyline": "^1.2.1",

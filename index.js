@@ -136,7 +136,7 @@ bot.onText(/\/new/, (msg) => {
     if (!isAuthenticated(msg.from.id)) return bot.sendMessage(msg.chat.id, '🚫 Anda belum terdaftar.');
     if (userSessions[msg.from.id]) return bot.sendMessage(msg.chat.id, '⚠️ Sesi lama masih berjalan.');
     
-    userSessions[msg.from.id] = { state: 'awaiting_project_name' };
+    userSessions[msg.from.id] = { state: 'awaiting_project_name', displayName: msg.from.first_name || 'Teknisi', username: msg.from.username || '' };
     bot.sendMessage(msg.chat.id, '🆕 Sesi baru.\nKetik **Nama Proyek** Anda:', { parse_mode: 'Markdown' });
 });
 
@@ -280,7 +280,7 @@ bot.on('callback_query', async (cb) => {
             const splitterDetails = SECONDARY_ASSETS.ODP_SPLITTER.items[splitterName];
             
             session.pendingItem.quantity = 1;
-            await db.addItemToProject(session.projectId, session.pendingItem);
+            await db.addItemToProject(session.projectId, session.pendingItem, session.pendingItem.pointId || null);
 
             await db.addItemToProject(session.projectId, {
                 category: 'AKSESORIS', description: `Splitter ODP ${splitterName}`, quantity: 1,
@@ -324,7 +324,7 @@ bot.on('message', async (msg) => {
              const itemName = `${session.pendingItem.category} - ${text}`;
              session.pendingItem.description = itemName;
              session.pendingItem.quantity = 1;
-             await db.addItemToProject(session.projectId, session.pendingItem);
+             await db.addItemToProject(session.projectId, session.pendingItem, session.pendingItem.pointId || null);
              
              if(session.pendingItem.category === 'ODC'){
                 const splitterDetails = SECONDARY_ASSETS.ODC_SPLITTER.items['1x4'];
@@ -348,7 +348,7 @@ bot.on('message', async (msg) => {
                 return bot.sendMessage(chatId, 'Jumlah tidak valid. Masukkan angka positif.');
             }
             session.pendingItem.quantity = quantity;
-            await db.addItemToProject(session.projectId, session.pendingItem);
+            await db.addItemToProject(session.projectId, session.pendingItem, session.pendingItem.pointId || null);
             
             await bot.sendMessage(chatId, `✅ Item **${session.pendingItem.description}** sejumlah **${quantity}** ditambahkan ke RAB.`);
             await returnToMainMenu(chatId, null, session);
@@ -397,7 +397,7 @@ bot.on('location', async (msg) => {
 async function generateFinalReports(chatId, userId, session) {
     await bot.sendMessage(chatId, '⏳ Memproses laporan akhir (Peta, KML, CSV RAB)...');
     try {
-        const user = from;
+        const user = { first_name: session.displayName || 'Teknisi', username: session.username || 'N/A' };
         const projectItems = await db.getProjectItems(session.projectId);
         const points = await db.getProjectPoints(session.projectId, 'ASSET');
 

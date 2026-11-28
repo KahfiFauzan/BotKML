@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { Parser } = require('json2csv');
 const nodemailer = require('nodemailer');
+const { logError } = require('./logger.js');
 const { ASSET_CONFIG } = require('./assetConfig');
 
 const getHaversineDistance = (p1, p2) => {

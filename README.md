@@ -1,95 +1,42 @@
-# 🤖 BotKML - Bot Telegram Pemetaan Infrastruktur
+# Infranexia KML Incident Assistant
 
-**BotKML** adalah bot Telegram yang dirancang untuk membantu teknisi atau petugas lapangan dalam melakukan **pemetaan aset infrastruktur**, seperti Tiang, ODC, ODP, Handhole, dan Jalur Kabel. Bot ini memungkinkan pengguna mengirim titik lokasi, memilih aset terkait, memilih jenis kabel, dan secara otomatis menghasilkan file KML serta peta visual.
+**Internship mapping prototype (2025) — not a production service.**
 
----
+This is the updated *project/display name* for the existing BotKML repository. The repository URL stays unchanged so existing links continue to work.
 
-## 📦 Fitur Utama
+## What is implemented in source
 
-- 🔐 Registrasi pengguna berbasis NIK
-- 📍 Input lokasi langsung dari Telegram
-- 🏗️ Pilih aset infrastruktur (Tiang, ODP, ODC, Handhole, Kabel Galian)
-- 📝 Input nama aset secara manual
-- 🔌 Pilih jenis kabel: Udara, Galian Kuning, Galian Merah
-- 🗺️ Visualisasi peta dari titik-titik
-- 🗂️ Otomatis menghasilkan file KML untuk Google Earth/GIS
+- Telegram long-polling bot with NIK allowlist registration, per-user in-memory sessions, and SQLite project/location storage.
+- User-submitted asset locations for ODC, ODP, poles, handholes; selectable equipment and pricing items.
+- Cable-route waypoint entry and total **straight-line Haversine segment distance** as an estimate, not surveyed actual cable length.
+- Geoapify static PNG with OSM-bright map style; KML placemarks for assets and CSV RAB reports.
+- Optional Gmail/Nodemailer reports, with Telegram file fallback.
 
----
+## Not implemented / not verified
 
-## 🚀 Cara Instalasi
+- Automatic discovery of the closest ODP/ODC from a real network inventory.
+- Outage auto-detection, network topology lookup, road-matched routes or accurate physical cable distance.
+- Full OpenStreetMap integration: the code uses Geoapify static maps with an OSM style.
+- KML cable LineStrings (the generated KML currently lists assets only).
+- Production deployment, real-user validation, or an automated integration test suite.
 
-### 1. Clone Project
+## Code review findings
 
-```bash
-git clone https://github.com/username/BotKML.git
-cd BotKML
+- Previously, report generation referenced an undefined `from` variable; changed to sender metadata stored in the session.
+- SQLite item insertion must receive the point_id separately; corrected relevant calls to preserve asset links.
+- `generateReports.js` used `logError` without importing it; fixed.
+- Registration and sessions are not persistent across restarts.
+- Project names should be sanitized before being used as file paths; do not use untrusted data in production.
+- Older repository history includes bundled dependencies, a local SQLite database and logs; these are not appropriate for a public production repository. Audit history and remove or rotate any sensitive operational data or credentials before real deployment.
 
-## **Instal Dependensi**
-npm install
+## Portfolio preview
 
+Browser-based educational preview, using synthetic asset names, coordinates and distances. It does not connect to company data, Telegram, or a live network.
 
-Buatkan File .env
-cp .envexample .env
+https://kahfifauzan.github.io/#work
 
-TELEGRAM_TOKEN=your_telegram_bot_token
-GEOAPIFY_API_KEY=your_geoapify_api_key
-ALLOWED_NIKS=123456,987654,456789
+## Run locally with test data
 
-##**Jalankan Bot**##
-bash
-Copy
-Edit
-node index.js
+Run npm install, then npm run check. Configure a private .env with TELEGRAM_TOKEN, GEOAPIFY_API_KEY, ALLOWED_NIKS and optional EMAIL_USER, EMAIL_PASS and EMAIL_TO. Launch with node index.js. Never commit .env or real NIK/customer/network coordinates.
 
-
-🧑‍💻 Panduan Penggunaan Bot
-1. Registrasi
-bash
-Copy
-Edit
-/register NIK_ANDA
-Hanya NIK yang termasuk di ALLOWED_NIKS yang bisa mendaftar.
-
-2. Mulai Pemetaan
-bash
-Copy
-Edit
-/new
-Masukkan nama proyek dan nama pekerjaan sesuai instruksi.
-
-3. Input Titik
-Kirim lokasi melalui fitur "📍 Kirim Lokasi"
-
-Pilih aset yang berada di titik tersebut
-
-(Jika diminta) Masukkan nama aset manual
-
-Pilih jenis kabel yang terhubung dari titik tersebut
-
-4. Ulangi Input Titik
-Lakukan proses di atas untuk semua titik yang ingin Anda petakan.
-
-5. Selesai
-bash
-Copy
-Edit
-/done
-Bot akan mengirim:
-
-🗺️ Peta dalam format gambar PNG
-
-📋 Detail titik dan jarak antar titik
-
-🗂️ File KML untuk digunakan di Google Earth
-
-
-
-📖 Perintah Penting
-Perintah	Fungsi
-/start / /help	Menampilkan panduan penggunaan
-/register NIK	Mendaftarkan diri dengan NIK
-/new	Memulai sesi pemetaan baru
-/cancel	Membatalkan sesi pemetaan
-/done	Menyelesaikan sesi dan mengirim hasil pemetaan
-
-
+Technology: Node.js, Telegram Bot API, SQLite, Geoapify / OpenStreetMap styled base map, Haversine distance, KML, CSV and Nodemailer.
