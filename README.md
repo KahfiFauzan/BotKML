@@ -1,8 +1,8 @@
-# Infranexia KML Incident Assistant
+# Bot KML
 
 **Internship mapping prototype (2025) — not a production service.**
 
-This is the updated *project/display name* for the existing BotKML repository. The repository URL stays unchanged so existing links continue to work.
+Bot KML is the project name used in the portfolio and in this repository. The existing GitHub repository URL remains unchanged.
 
 ## What is implemented in source
 

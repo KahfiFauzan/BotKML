@@ -1,5 +1,5 @@
 {
-  "name": "infranexia-kml-incident-assistant",
+  "name": "bot-kml",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -9,7 +9,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "Internship prototype for Telegram-assisted telecom asset mapping, estimated cable distance and KML/CSV reports.",
+  "description": "2025 Telegram asset mapping and KML/CSV RAB reporting prototype using Node.js, SQLite and Geoapify.",
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.1",
     "@mapbox/polyline": "^1.2.1",
